@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Escudo Tilt</string>
+    <string name="hero_banner_description">Ilustración de escudo holográfico anti-espía protegiendo la pantalla</string>
+    <string name="notification_channel_name">Escudo Anti-Espía Activo</string>
+    <string name="notification_channel_description">Mantiene el filtro de privacidad por inclinación y los controles flotantes sobre otras aplicaciones</string>
+    <string name="notification_title">Escudo Tilt activo en segundo plano</string>
+    <string name="notification_text_active">Filtro anti-miradas vigilando desde %1$.1f° sin bloquear la pantalla</string>
+    <string name="notification_text_paused">Escudo en pausa — toca para reanudar</string>
+    <string name="action_toggle_pause">Pausar / Reanudar</string>
+    <string name="action_blackout">Pantalla Negra</string>
+    <string name="action_stop">Detener</string>
+    <string name="tab_shield">Escudo</string>
+    <string name="tab_zones">Zonas</string>
+    <string name="tab_ai">IA Escudo</string>
+</resources>

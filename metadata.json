@@ -1,0 +1,6 @@
+{
+  "name": "Escudo Tilt",
+  "description": "Filtro de privacidad anti-espía en segundo plano con sensor desde 1 grado, controles flotantes sobre otras apps y perfiles inteligentes con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
